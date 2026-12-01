@@ -4,7 +4,11 @@ A printed circuit board for evaluating an AVR microcontroller.
 
 ## Fabrication files
 
-The Gerber archive is in preparation and will be added to [Manufacturing/Gerber/](Manufacturing/Gerber/). The fabrication release is limited to Gerber files. The editable PCB layout and schematic are kept private.
+The Gerber archive is in preparation and will be added to [Manufacturing/Gerber/](Manufacturing/Gerber/). The fabrication release is limited to Gerber files.
+
+## PCB images
+
+PCB images will be added to [Images/](Images/) as visual references. The editable PCB layout and schematic are kept private.
 
 ## License
 

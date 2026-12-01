@@ -4,3 +4,4 @@
 
 - Initialized the repository and documented the scope of the Gerber-only fabrication release.
 - Prepared the directory for the Gerber archive.
+- Added a directory for PCB images and documented their inclusion alongside the Gerber release.
