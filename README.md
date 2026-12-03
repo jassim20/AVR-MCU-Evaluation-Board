@@ -2,6 +2,11 @@
 
 A printed circuit board for evaluating an AVR microcontroller.
 
+## Project status
+
+- **Hardware:** The board has not been tested yet.
+- **Firmware:** Drivers for this board have not been written yet.
+
 ## Fabrication files
 
 - [Gerber archive](Manufacturing/Gerber/Gerber.zip)
