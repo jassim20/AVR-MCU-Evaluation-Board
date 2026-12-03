@@ -4,7 +4,8 @@ A printed circuit board for evaluating an AVR microcontroller.
 
 ## Fabrication files
 
-The Gerber archive is in preparation and will be added to [Manufacturing/Gerber/](Manufacturing/Gerber/). The fabrication release is limited to Gerber files.
+- [Gerber archive](Manufacturing/Gerber/Gerber.zip)
+- [NC drill archive](Manufacturing/Gerber/NC%20Drill.zip) with round-hole and slot drill files
 
 ## PCB images
 

@@ -1,3 +1,6 @@
-# Gerber files
+# Fabrication files
 
-The Gerber archive has not been published yet. When it is available, check the board outline and the exported layers in a Gerber viewer before ordering. Check with your fabricator whether it also requires separate drill data.
+- [Gerber.zip](Gerber.zip) contains the exported Gerber layers.
+- [NC Drill.zip](NC%20Drill.zip) contains round-hole and slot drill files.
+
+Before ordering, inspect the board outline, Gerber layers, and drill alignment together in a fabrication viewer.
