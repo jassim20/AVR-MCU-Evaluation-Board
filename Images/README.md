@@ -1,3 +1,4 @@
 # PCB images
 
-This directory will contain visual previews of the AVR MCU Evaluation Board. PCB images have not been published yet.
+- [3D view of the populated PCB](01-pcb-3d.png)
+- [2D view of the routed PCB](02-pcb-2d.png)

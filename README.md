@@ -9,7 +9,11 @@ A printed circuit board for evaluating an AVR microcontroller.
 
 ## PCB images
 
-PCB images will be added to [Images/](Images/) as visual references. The editable PCB layout and schematic are kept private.
+The screenshots below show the populated board in 3D and the routed PCB in 2D. The editable PCB layout and schematic are kept private.
+
+![Populated AVR evaluation board in 3D](Images/01-pcb-3d.png)
+
+![Routed AVR evaluation board in 2D](Images/02-pcb-2d.png)
 
 ## License
 
