@@ -2,8 +2,6 @@
 
 A printed circuit board for evaluating an AVR microcontroller.
 
-## Project status
-
 ## Fabrication files
 
 - [Gerber archive](Manufacturing/Gerber/Gerber.zip)
